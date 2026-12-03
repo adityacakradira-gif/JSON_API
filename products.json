@@ -1,0 +1,404 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 15",
+      "category": "smartphone",
+      "price": 799.0,
+      "description": "6.1-inch OLED with A16 chip and dual camera.",
+      "thumbnail": "https://placehold.co/400x300?text=iPhone+15"
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S24",
+      "category": "smartphone",
+      "price": 799.0,
+      "description": "Bright AMOLED display with AI camera features.",
+      "thumbnail": "https://placehold.co/400x300?text=Samsung+Galaxy+S24"
+    },
+    {
+      "id": 3,
+      "title": "Google Pixel 8",
+      "category": "smartphone",
+      "price": 699.0,
+      "description": "Clean Android with a top-tier camera.",
+      "thumbnail": "https://placehold.co/400x300?text=Google+Pixel+8"
+    },
+    {
+      "id": 4,
+      "title": "Xiaomi 14",
+      "category": "smartphone",
+      "price": 649.0,
+      "description": "Flagship performance with Leica optics.",
+      "thumbnail": "https://placehold.co/400x300?text=Xiaomi+14"
+    },
+    {
+      "id": 5,
+      "title": "OnePlus 12",
+      "category": "smartphone",
+      "price": 799.0,
+      "description": "Fast charging and smooth 120Hz display.",
+      "thumbnail": "https://placehold.co/400x300?text=OnePlus+12"
+    },
+    {
+      "id": 6,
+      "title": "MacBook Air M2",
+      "category": "laptop",
+      "price": 1099.0,
+      "description": "Thin, fanless laptop with all-day battery.",
+      "thumbnail": "https://placehold.co/400x300?text=MacBook+Air+M2"
+    },
+    {
+      "id": 7,
+      "title": "Dell XPS 13",
+      "category": "laptop",
+      "price": 1299.0,
+      "description": "Compact laptop with an InfinityEdge display.",
+      "thumbnail": "https://placehold.co/400x300?text=Dell+XPS+13"
+    },
+    {
+      "id": 8,
+      "title": "Lenovo ThinkPad X1",
+      "category": "laptop",
+      "price": 1499.0,
+      "description": "Durable business laptop with great keyboard.",
+      "thumbnail": "https://placehold.co/400x300?text=Lenovo+ThinkPad+X1"
+    },
+    {
+      "id": 9,
+      "title": "ASUS ROG Zephyrus",
+      "category": "laptop",
+      "price": 1899.0,
+      "description": "Gaming laptop with high-refresh display.",
+      "thumbnail": "https://placehold.co/400x300?text=ASUS+ROG+Zephyrus"
+    },
+    {
+      "id": 10,
+      "title": "HP Pavilion 15",
+      "category": "laptop",
+      "price": 649.0,
+      "description": "Everyday laptop for school and office.",
+      "thumbnail": "https://placehold.co/400x300?text=HP+Pavilion+15"
+    },
+    {
+      "id": 11,
+      "title": "iPad Air",
+      "category": "tablet",
+      "price": 599.0,
+      "description": "10.9-inch tablet with M1 chip.",
+      "thumbnail": "https://placehold.co/400x300?text=iPad+Air"
+    },
+    {
+      "id": 12,
+      "title": "Samsung Galaxy Tab S9",
+      "category": "tablet",
+      "price": 799.0,
+      "description": "AMOLED tablet with S Pen included.",
+      "thumbnail": "https://placehold.co/400x300?text=Samsung+Galaxy+Tab+S9"
+    },
+    {
+      "id": 13,
+      "title": "Xiaomi Pad 6",
+      "category": "tablet",
+      "price": 349.0,
+      "description": "11-inch 144Hz display at a friendly price.",
+      "thumbnail": "https://placehold.co/400x300?text=Xiaomi+Pad+6"
+    },
+    {
+      "id": 14,
+      "title": "Lenovo Tab P12",
+      "category": "tablet",
+      "price": 299.0,
+      "description": "Large screen tablet for streaming.",
+      "thumbnail": "https://placehold.co/400x300?text=Lenovo+Tab+P12"
+    },
+    {
+      "id": 15,
+      "title": "iPad Mini",
+      "category": "tablet",
+      "price": 499.0,
+      "description": "Compact 8.3-inch tablet for travel.",
+      "thumbnail": "https://placehold.co/400x300?text=iPad+Mini"
+    },
+    {
+      "id": 16,
+      "title": "Apple Watch Series 9",
+      "category": "smartwatch",
+      "price": 399.0,
+      "description": "Health tracking with a bright always-on display.",
+      "thumbnail": "https://placehold.co/400x300?text=Apple+Watch+Series+9"
+    },
+    {
+      "id": 17,
+      "title": "Galaxy Watch 6",
+      "category": "smartwatch",
+      "price": 299.0,
+      "description": "Sleep and fitness tracking on your wrist.",
+      "thumbnail": "https://placehold.co/400x300?text=Galaxy+Watch+6"
+    },
+    {
+      "id": 18,
+      "title": "Garmin Forerunner 265",
+      "category": "smartwatch",
+      "price": 449.0,
+      "description": "GPS running watch with AMOLED screen.",
+      "thumbnail": "https://placehold.co/400x300?text=Garmin+Forerunner+265"
+    },
+    {
+      "id": 19,
+      "title": "Fitbit Charge 6",
+      "category": "smartwatch",
+      "price": 159.0,
+      "description": "Slim fitness tracker with heart-rate sensor.",
+      "thumbnail": "https://placehold.co/400x300?text=Fitbit+Charge+6"
+    },
+    {
+      "id": 20,
+      "title": "Amazfit GTR 4",
+      "category": "smartwatch",
+      "price": 199.0,
+      "description": "Long battery life with 150+ sport modes.",
+      "thumbnail": "https://placehold.co/400x300?text=Amazfit+GTR+4"
+    },
+    {
+      "id": 21,
+      "title": "Sony WH-1000XM5",
+      "category": "headphone",
+      "price": 399.0,
+      "description": "Industry-leading noise cancelling headphones.",
+      "thumbnail": "https://placehold.co/400x300?text=Sony+WH-1000XM5"
+    },
+    {
+      "id": 22,
+      "title": "AirPods Pro 2",
+      "category": "headphone",
+      "price": 249.0,
+      "description": "Wireless earbuds with active noise cancelling.",
+      "thumbnail": "https://placehold.co/400x300?text=AirPods+Pro+2"
+    },
+    {
+      "id": 23,
+      "title": "Bose QuietComfort 45",
+      "category": "headphone",
+      "price": 329.0,
+      "description": "Comfortable ANC headphones, 24h battery.",
+      "thumbnail": "https://placehold.co/400x300?text=Bose+QuietComfort+45"
+    },
+    {
+      "id": 24,
+      "title": "JBL Tune 760NC",
+      "category": "headphone",
+      "price": 129.0,
+      "description": "Wireless headphones with deep bass.",
+      "thumbnail": "https://placehold.co/400x300?text=JBL+Tune+760NC"
+    },
+    {
+      "id": 25,
+      "title": "Samsung Galaxy Buds2",
+      "category": "headphone",
+      "price": 149.0,
+      "description": "Compact earbuds with clear sound.",
+      "thumbnail": "https://placehold.co/400x300?text=Samsung+Galaxy+Buds2"
+    },
+    {
+      "id": 26,
+      "title": "Canon EOS R50",
+      "category": "camera",
+      "price": 679.0,
+      "description": "Beginner mirrorless camera with 4K video.",
+      "thumbnail": "https://placehold.co/400x300?text=Canon+EOS+R50"
+    },
+    {
+      "id": 27,
+      "title": "Sony Alpha a6400",
+      "category": "camera",
+      "price": 899.0,
+      "description": "Fast autofocus mirrorless camera.",
+      "thumbnail": "https://placehold.co/400x300?text=Sony+Alpha+a6400"
+    },
+    {
+      "id": 28,
+      "title": "Nikon Z30",
+      "category": "camera",
+      "price": 709.0,
+      "description": "Vlogging camera with a flip-out screen.",
+      "thumbnail": "https://placehold.co/400x300?text=Nikon+Z30"
+    },
+    {
+      "id": 29,
+      "title": "GoPro Hero 12",
+      "category": "camera",
+      "price": 399.0,
+      "description": "Waterproof action camera with 5.3K video.",
+      "thumbnail": "https://placehold.co/400x300?text=GoPro+Hero+12"
+    },
+    {
+      "id": 30,
+      "title": "Fujifilm Instax Mini 12",
+      "category": "camera",
+      "price": 79.0,
+      "description": "Instant camera for fun, quick prints.",
+      "thumbnail": "https://placehold.co/400x300?text=Fujifilm+Instax+Mini+12"
+    },
+    {
+      "id": 31,
+      "title": "PlayStation 5",
+      "category": "gaming",
+      "price": 499.0,
+      "description": "Next-gen console with ultra-fast SSD.",
+      "thumbnail": "https://placehold.co/400x300?text=PlayStation+5"
+    },
+    {
+      "id": 32,
+      "title": "Xbox Series X",
+      "category": "gaming",
+      "price": 499.0,
+      "description": "Powerful 4K gaming console.",
+      "thumbnail": "https://placehold.co/400x300?text=Xbox+Series+X"
+    },
+    {
+      "id": 33,
+      "title": "Nintendo Switch OLED",
+      "category": "gaming",
+      "price": 349.0,
+      "description": "Hybrid console with a vivid OLED screen.",
+      "thumbnail": "https://placehold.co/400x300?text=Nintendo+Switch+OLED"
+    },
+    {
+      "id": 34,
+      "title": "Steam Deck",
+      "category": "gaming",
+      "price": 399.0,
+      "description": "Handheld PC for your Steam library.",
+      "thumbnail": "https://placehold.co/400x300?text=Steam+Deck"
+    },
+    {
+      "id": 35,
+      "title": "Logitech G Pro Controller",
+      "category": "gaming",
+      "price": 59.0,
+      "description": "Responsive wireless gamepad.",
+      "thumbnail": "https://placehold.co/400x300?text=Logitech+G+Pro+Controller"
+    },
+    {
+      "id": 36,
+      "title": "LG UltraGear 27",
+      "category": "monitor",
+      "price": 329.0,
+      "description": "27-inch QHD monitor with 165Hz refresh.",
+      "thumbnail": "https://placehold.co/400x300?text=LG+UltraGear+27"
+    },
+    {
+      "id": 37,
+      "title": "Dell UltraSharp U2723QE",
+      "category": "monitor",
+      "price": 599.0,
+      "description": "4K IPS monitor with USB-C hub.",
+      "thumbnail": "https://placehold.co/400x300?text=Dell+UltraSharp+U2723QE"
+    },
+    {
+      "id": 38,
+      "title": "Samsung Odyssey G5",
+      "category": "monitor",
+      "price": 299.0,
+      "description": "32-inch curved gaming monitor.",
+      "thumbnail": "https://placehold.co/400x300?text=Samsung+Odyssey+G5"
+    },
+    {
+      "id": 39,
+      "title": "ASUS ProArt PA278",
+      "category": "monitor",
+      "price": 379.0,
+      "description": "Color-accurate monitor for creators.",
+      "thumbnail": "https://placehold.co/400x300?text=ASUS+ProArt+PA278"
+    },
+    {
+      "id": 40,
+      "title": "Acer Nitro VG240Y",
+      "category": "monitor",
+      "price": 129.0,
+      "description": "24-inch full HD monitor, 144Hz.",
+      "thumbnail": "https://placehold.co/400x300?text=Acer+Nitro+VG240Y"
+    },
+    {
+      "id": 41,
+      "title": "Logitech MX Keys",
+      "category": "keyboard",
+      "price": 119.0,
+      "description": "Wireless backlit keyboard for productivity.",
+      "thumbnail": "https://placehold.co/400x300?text=Logitech+MX+Keys"
+    },
+    {
+      "id": 42,
+      "title": "Keychron K2",
+      "category": "keyboard",
+      "price": 89.0,
+      "description": "Compact wireless mechanical keyboard.",
+      "thumbnail": "https://placehold.co/400x300?text=Keychron+K2"
+    },
+    {
+      "id": 43,
+      "title": "Razer BlackWidow V4",
+      "category": "keyboard",
+      "price": 169.0,
+      "description": "Mechanical gaming keyboard with RGB.",
+      "thumbnail": "https://placehold.co/400x300?text=Razer+BlackWidow+V4"
+    },
+    {
+      "id": 44,
+      "title": "Apple Magic Keyboard",
+      "category": "keyboard",
+      "price": 99.0,
+      "description": "Slim wireless keyboard with Touch ID.",
+      "thumbnail": "https://placehold.co/400x300?text=Apple+Magic+Keyboard"
+    },
+    {
+      "id": 45,
+      "title": "Redragon Kumara K552",
+      "category": "keyboard",
+      "price": 39.0,
+      "description": "Budget tenkeyless mechanical keyboard.",
+      "thumbnail": "https://placehold.co/400x300?text=Redragon+Kumara+K552"
+    },
+    {
+      "id": 46,
+      "title": "JBL Flip 6",
+      "category": "speaker",
+      "price": 129.0,
+      "description": "Portable waterproof Bluetooth speaker.",
+      "thumbnail": "https://placehold.co/400x300?text=JBL+Flip+6"
+    },
+    {
+      "id": 47,
+      "title": "Bose SoundLink Flex",
+      "category": "speaker",
+      "price": 149.0,
+      "description": "Rugged speaker with clear, deep sound.",
+      "thumbnail": "https://placehold.co/400x300?text=Bose+SoundLink+Flex"
+    },
+    {
+      "id": 48,
+      "title": "Sonos Era 100",
+      "category": "speaker",
+      "price": 249.0,
+      "description": "Smart speaker with rich stereo sound.",
+      "thumbnail": "https://placehold.co/400x300?text=Sonos+Era+100"
+    },
+    {
+      "id": 49,
+      "title": "Marshall Emberton II",
+      "category": "speaker",
+      "price": 169.0,
+      "description": "Compact speaker with 360-degree sound.",
+      "thumbnail": "https://placehold.co/400x300?text=Marshall+Emberton+II"
+    },
+    {
+      "id": 50,
+      "title": "Xiaomi Smart Speaker",
+      "category": "speaker",
+      "price": 59.0,
+      "description": "Voice-controlled speaker for your home.",
+      "thumbnail": "https://placehold.co/400x300?text=Xiaomi+Smart+Speaker"
+    }
+  ]
+}
