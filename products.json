@@ -2,163 +2,83 @@
   "products": [
     {
       "id": 1,
-      "title": "Apple iPhone 5s",
+      "title": "Apple iPhone 16 128GB",
       "category": "Smartphone",
-      "description": "Smartphone Apple dengan desain compact, layar Retina, dan kamera iSight.",
-      "price": 129.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-5s/thumbnail.webp"
+      "description": "Smartphone Apple dengan chip A18, layar Super Retina XDR 6,1 inci, dan kamera Fusion 48 MP.",
+      "price": 799,
+      "thumbnail": "https://www.costco.com.tw/medias/sys_master/images/h77/h1c/274498548203550.jpg"
     },
     {
       "id": 2,
-      "title": "Apple iPhone 6",
+      "title": "Samsung Galaxy S25 FE",
       "category": "Smartphone",
-      "description": "iPhone generasi 6 dengan layar Retina HD dan desain aluminium tipis.",
-      "price": 159.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
+      "description": "Smartphone Samsung dengan layar Dynamic AMOLED 2X 120 Hz dan kamera belakang tiga lensa.",
+      "price": 649,
+      "thumbnail": "https://cdn2.cellphones.com.vn/x/media/catalog/product/s/a/samsung-galaxy-s25-fe-navy-1.jpg"
     },
     {
       "id": 3,
-      "title": "Apple iPhone 6 Plus",
+      "title": "OnePlus 13R",
       "category": "Smartphone",
-      "description": "Smartphone layar besar dengan kamera iSight dan performa iOS.",
-      "price": 189.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6-plus/thumbnail.webp"
+      "description": "Smartphone OnePlus dengan Snapdragon 8 Gen 3, layar AMOLED 120 Hz, dan baterai 6.000 mAh.",
+      "price": 599,
+      "thumbnail": "https://image01-in.oneplus.net/media/202412/19/d4bf9ab6f3183d716f74b56f48e480ee.png"
     },
     {
       "id": 4,
-      "title": "Apple iPhone X",
+      "title": "Apple iPhone 17e",
       "category": "Smartphone",
-      "description": "iPhone dengan layar OLED edge-to-edge dan Face ID.",
-      "price": 299.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp"
+      "description": "Smartphone Apple dengan chip A19, layar Super Retina XDR 6,1 inci, dan kamera Fusion 48 MP.",
+      "price": 599,
+      "thumbnail": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone-17e.png"
     },
     {
       "id": 5,
-      "title": "Apple iPhone 11",
+      "title": "Samsung Galaxy A56 5G",
       "category": "Smartphone",
-      "description": "Smartphone dengan kamera ganda, mode malam, dan chip A13 Bionic.",
-      "price": 399.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-11/thumbnail.webp"
+      "description": "Smartphone 5G dengan layar Super AMOLED 120 Hz, kamera utama 50 MP dengan OIS, dan baterai 5.000 mAh.",
+      "price": 399,
+      "thumbnail": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp"
     },
     {
       "id": 6,
-      "title": "Samsung Galaxy S7",
-      "category": "Smartphone",
-      "description": "Smartphone Samsung dengan layar Super AMOLED dan kamera Dual Pixel.",
-      "price": 349.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+      "title": "Apple MacBook Air M4 13-inch",
+      "category": "Laptop",
+      "description": "Laptop tipis Apple dengan chip M4, layar Liquid Retina 13,6 inci, dan daya tahan baterai hingga 18 jam.",
+      "price": 999,
+      "thumbnail": "https://fr.shopping.rakuten.com/pictures/019981f8-eff5-74f6-83c5-47073c55300f.jpg"
     },
     {
       "id": 7,
-      "title": "Samsung Galaxy S8",
-      "category": "Smartphone",
-      "description": "Smartphone dengan Infinity Display dan desain premium.",
-      "price": 449.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+      "title": "ASUS ROG Zephyrus G14",
+      "category": "Laptop",
+      "description": "Laptop gaming ringkas dengan layar 14 inci dan desain ROG untuk gaming serta pekerjaan kreatif.",
+      "price": 1599,
+      "thumbnail": "https://www.firstshop.co.za/cdn/shop/files/90nr0i01-m00350-gaming-laptops-1182298470.jpg?v=1753865836&width=1000"
     },
     {
       "id": 8,
-      "title": "Samsung Galaxy S10",
-      "category": "Smartphone",
-      "description": "Smartphone dengan layar Dynamic AMOLED dan sistem kamera serbaguna.",
-      "price": 599.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp"
+      "title": "Apple iPad mini A17 Pro",
+      "category": "Tablet",
+      "description": "Tablet ringkas Apple dengan chip A17 Pro dan layar Liquid Retina 8,3 inci.",
+      "price": 499,
+      "thumbnail": "https://www.apple.com/newsroom/images/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/article/Apple-iPad-mini-purple-241015_inline.jpg.large_2x.jpg"
     },
     {
       "id": 9,
-      "title": "Vivo S1",
-      "category": "Smartphone",
-      "description": "Smartphone Vivo dengan layar luas dan kamera depan untuk selfie.",
-      "price": 229.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
+      "title": "Apple Watch Series 11 46mm",
+      "category": "Smartwatch",
+      "description": "Jam tangan pintar Apple dengan casing aluminium Jet Black dan sport band hitam.",
+      "price": 399,
+      "thumbnail": "https://www.switch.sg/cdn/shop/files/IMG-18079955_m_jpeg_1_2c5492f3-d18f-4be6-bc56-e3e936776eff.jpg?v=1757490035"
     },
     {
       "id": 10,
-      "title": "Vivo V9",
-      "category": "Smartphone",
-      "description": "Smartphone dengan layar FullView dan kamera selfie beresolusi tinggi.",
-      "price": 199.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
-    },
-    {
-      "id": 11,
-      "title": "Apple MacBook Pro 14 Inch Space Grey",
-      "category": "Laptop",
-      "description": "Laptop Apple dengan layar 14 inci dan performa untuk produktivitas profesional.",
-      "price": 1999.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
-    },
-    {
-      "id": 12,
-      "title": "Asus Zenbook Pro Dual Screen",
-      "category": "Laptop",
-      "description": "Laptop Asus dengan dua layar untuk multitasking dan pekerjaan kreatif.",
-      "price": 1799.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp"
-    },
-    {
-      "id": 13,
-      "title": "Huawei MateBook X Pro",
-      "category": "Laptop",
-      "description": "Laptop tipis dengan layar resolusi tinggi dan desain premium.",
-      "price": 1399.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp"
-    },
-    {
-      "id": 14,
-      "title": "Lenovo Yoga 920",
-      "category": "Laptop",
-      "description": "Laptop convertible 2-in-1 dengan engsel fleksibel dan layar sentuh.",
-      "price": 1099.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp"
-    },
-    {
-      "id": 15,
-      "title": "Dell XPS 13 9300",
-      "category": "Laptop",
-      "description": "Laptop ringkas dengan layar InfinityEdge dan performa untuk aktivitas harian.",
-      "price": 1499.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp"
-    },
-    {
-      "id": 16,
-      "title": "MacBook Pro",
-      "category": "Laptop",
-      "description": "Laptop Apple untuk kebutuhan kerja, belajar, dan pengolahan konten.",
-      "price": 1699.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/macbook-pro/thumbnail.webp"
-    },
-    {
-      "id": 17,
-      "title": "Samsung Galaxy Tab",
-      "category": "Tablet",
-      "description": "Tablet Samsung untuk membaca, belajar, hiburan, dan produktivitas.",
-      "price": 499.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab/thumbnail.webp"
-    },
-    {
-      "id": 18,
-      "title": "Apple iPad Mini",
-      "category": "Tablet",
-      "description": "Tablet ringkas Apple dengan layar tajam untuk aktivitas mobile.",
-      "price": 599.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/tablets/apple-ipad-mini/thumbnail.webp"
-    },
-    {
-      "id": 19,
-      "title": "Wireless Headphones",
-      "category": "Audio Device",
-      "description": "Headphone nirkabel untuk mendengarkan musik dan mengikuti rapat online.",
-      "price": 89.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
-    },
-    {
-      "id": 20,
-      "title": "Apple AirPods Max Silver",
-      "category": "Audio Device",
-      "description": "Headphone over-ear dengan desain premium dan audio berkualitas tinggi.",
-      "price": 549.99,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+      "title": "Sony WH-1000XM5",
+      "category": "Headphones",
+      "description": "Headphone over-ear nirkabel Sony dengan active noise cancelling dan desain bantalan telinga empuk.",
+      "price": 349,
+      "thumbnail": "https://cdn.uniquephoto.com/resources/uniquephoto/images/products/processed/SYCD3506.detail.a.png"
     }
   ]
 }
