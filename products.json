@@ -1,84 +1,165 @@
 {
+  "total": 20,
   "products": [
     {
       "id": 1,
-      "title": "iPhone 6",
-      "category": "Smartphone",
-      "description": "iPhone klasik dengan layar 4,7 inci.",
-      "price": 199,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
+      "title": "iPhone 15",
+      "description": "Chip A16 Bionic, kamera 48 MP, dan Dynamic Island.",
+      "category": "smartphone",
+      "price": 799,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/iphone-15.jpg"
     },
     {
       "id": 2,
-      "title": "Samsung Galaxy S25 FE",
-      "category": "Smartphone",
-      "description": "HP Samsung dengan layar AMOLED 120 Hz.",
-      "price": 649,
-      "thumbnail": "https://cdn2.cellphones.com.vn/x/media/catalog/product/s/a/samsung-galaxy-s25-fe-navy-1.jpg"
+      "title": "MacBook Air M2",
+      "description": "Ringan, bertenaga, dan baterai tahan seharian.",
+      "category": "laptop",
+      "price": 1099,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/macbook-air-m2.jpg"
     },
     {
       "id": 3,
-      "title": "OnePlus 13R",
-      "category": "Smartphone",
-      "description": "HP dengan Snapdragon 8 Gen 3 dan baterai 6.000 mAh.",
-      "price": 599,
-      "thumbnail": "https://image01-in.oneplus.net/media/202412/19/d4bf9ab6f3183d716f74b56f48e480ee.png"
+      "title": "iPad 10th Gen",
+      "description": "Layar 10,9 inci untuk belajar, bekerja, dan hiburan.",
+      "category": "tablet",
+      "price": 349,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/ipad-10th-gen.jpg"
     },
     {
       "id": 4,
-      "title": "Apple iPhone 17e",
-      "category": "Smartphone",
-      "description": "iPhone dengan chip A19 dan kamera 48 MP.",
-      "price": 599,
-      "thumbnail": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone-17e.png"
+      "title": "Sony WH-1000XM5",
+      "description": "Noise cancelling terbaik dengan baterai hingga 30 jam.",
+      "category": "audio",
+      "price": 399,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/sony-wh-1000xm5.jpg"
     },
     {
       "id": 5,
-      "title": "Samsung Galaxy A56 5G",
-      "category": "Smartphone",
-      "description": "HP 5G dengan layar AMOLED 120 Hz.",
-      "price": 399,
-      "thumbnail": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp"
+      "title": "Samsung Galaxy Watch7",
+      "description": "Pantau kesehatan, tidur, dan olahraga dengan akurat.",
+      "category": "wearables",
+      "price": 299,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/samsung-galaxy-watch7.jpg"
     },
     {
       "id": 6,
-      "title": "Apple AirPods Max Silver",
-      "category": "Headphones",
-      "description": "Headphone over-ear Apple dengan audio berkualitas tinggi.",
-      "price": 549,
-      "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+      "title": "PlayStation 5 Slim",
+      "description": "Konsol 4K dengan SSD cepat dan loading instan.",
+      "category": "gaming",
+      "price": 499,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/playstation-5-slim.jpg"
     },
     {
       "id": 7,
-      "title": "ASUS ROG Zephyrus G14",
-      "category": "Laptop",
-      "description": "Laptop gaming 14 inci untuk gaming dan kreativitas.",
-      "price": 1599,
-      "thumbnail": "https://www.firstshop.co.za/cdn/shop/files/90nr0i01-m00350-gaming-laptops-1182298470.jpg?v=1753865836&width=1000"
+      "title": "Anker Power Bank 20000mAh",
+      "description": "Kapasitas besar dengan fast charging untuk perjalanan.",
+      "category": "accessories",
+      "price": 59,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/anker-power-bank-20000mah.jpg"
     },
     {
       "id": 8,
-      "title": "Apple iPad mini A17 Pro",
-      "category": "Tablet",
-      "description": "Tablet ringkas dengan chip A17 Pro.",
-      "price": 499,
-      "thumbnail": "https://www.apple.com/newsroom/images/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/article/Apple-iPad-mini-purple-241015_inline.jpg.large_2x.jpg"
+      "title": "Canon EOS R50",
+      "description": "Kamera mirrorless 24 MP dengan video 4K.",
+      "category": "camera",
+      "price": 679,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/canon-eos-r50.jpg"
     },
     {
       "id": 9,
-      "title": "Apple Watch Series 11 46mm",
-      "category": "Smartwatch",
-      "description": "Jam pintar Apple dengan desain aluminium.",
-      "price": 399,
-      "thumbnail": "https://www.switch.sg/cdn/shop/files/IMG-18079955_m_jpeg_1_2c5492f3-d18f-4be6-bc56-e3e936776eff.jpg?v=1757490035"
+      "title": "LG UltraGear 27",
+      "description": "Monitor gaming 27 inci dengan refresh rate tinggi.",
+      "category": "monitor",
+      "price": 329,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/lg-ultragear-27.jpg"
     },
     {
       "id": 10,
-      "title": "Sony WH-1000XM5",
-      "category": "Headphones",
-      "description": "Headphone nirkabel dengan noise cancelling.",
+      "title": "Amazon Echo Dot",
+      "description": "Speaker pintar dengan asisten suara dan kontrol rumah.",
+      "category": "smart home",
+      "price": 49,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/amazon-echo-dot.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Samsung Galaxy S24",
+      "description": "Layar 120 Hz, kamera 50 MP, dan fitur Galaxy AI.",
+      "category": "smartphone",
+      "price": 799,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/samsung-galaxy-s24.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Dell XPS 13",
+      "description": "Layar tepi tipis dengan desain premium dan ringkas.",
+      "category": "laptop",
+      "price": 999,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/dell-xps-13.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Xiaomi Pad 6",
+      "description": "Layar 144 Hz 2,8K dengan performa lancar.",
+      "category": "tablet",
+      "price": 399,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/xiaomi-pad-6.jpg"
+    },
+    {
+      "id": 14,
+      "title": "AirPods Pro 2",
+      "description": "Earbuds nirkabel dengan peredam bising aktif.",
+      "category": "audio",
+      "price": 249,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/airpods-pro-2.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Xiaomi Smart Band 8",
+      "description": "Smart band ringan dengan layar AMOLED dan baterai awet.",
+      "category": "wearables",
+      "price": 59,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/xiaomi-smart-band-8.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Nintendo Switch OLED",
+      "description": "Konsol hybrid dengan layar OLED 7 inci.",
+      "category": "gaming",
       "price": 349,
-      "thumbnail": "https://cdn.uniquephoto.com/resources/uniquephoto/images/products/processed/SYCD3506.detail.a.png"
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/nintendo-switch-oled.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Logitech MX Master 3S",
+      "description": "Mouse ergonomis, senyap, dan presisi tinggi.",
+      "category": "accessories",
+      "price": 99,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/logitech-mx-master-3s.jpg"
+    },
+    {
+      "id": 18,
+      "title": "GoPro HERO12 Black",
+      "description": "Kamera aksi tahan air dengan stabilisasi mulus.",
+      "category": "camera",
+      "price": 349,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/gopro-hero12-black.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Samsung Odyssey G5 32",
+      "description": "Monitor 32 inci melengkung dengan 144 Hz.",
+      "category": "monitor",
+      "price": 449,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/samsung-odyssey-g5-32.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Xiaomi Smart Camera C300",
+      "description": "Kamera keamanan dengan night vision dan notifikasi.",
+      "category": "smart home",
+      "price": 35,
+      "thumbnail": "https://adityacakradira-gif.github.io/JSON_API/images/xiaomi-smart-camera-c300.jpg"
     }
   ]
 }
