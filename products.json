@@ -2,11 +2,11 @@
   "products": [
     {
       "id": 1,
-      "title": "Apple iPhone 16 128GB",
+      "title": "iPhone 6",
       "category": "Smartphone",
-      "description": "iPhone dengan chip A18 dan kamera 48 MP.",
-      "price": 799,
-      "thumbnail": "https://www.apple.com/v/iphone-16/a/images/overview/product-stories/design/iphone_16__c5bvots96suu_large.jpg"
+      "description": "iPhone klasik dengan layar 4,7 inci.",
+      "price": 199,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
     },
     {
       "id": 2,
@@ -42,11 +42,11 @@
     },
     {
       "id": 6,
-      "title": "Apple MacBook Air M4 13-inch",
-      "category": "Laptop",
-      "description": "Laptop tipis Apple dengan chip M4.",
-      "price": 999,
-      "thumbnail": "https://www.apple.com/v/macbook-air/m/images/overview/design/design_hero__f4w6v4b9f0ya_large.jpg"
+      "title": "Apple AirPods Max Silver",
+      "category": "Headphones",
+      "description": "Headphone over-ear Apple dengan audio berkualitas tinggi.",
+      "price": 549,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
     },
     {
       "id": 7,
