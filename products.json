@@ -4,15 +4,15 @@
       "id": 1,
       "title": "Apple iPhone 16 128GB",
       "category": "Smartphone",
-      "description": "Smartphone Apple dengan chip A18, layar Super Retina XDR 6,1 inci, dan kamera Fusion 48 MP.",
+      "description": "iPhone dengan chip A18 dan kamera 48 MP.",
       "price": 799,
-      "thumbnail": "https://www.costco.com.tw/medias/sys_master/images/h77/h1c/274498548203550.jpg"
+      "thumbnail": "https://www.apple.com/v/iphone-16/a/images/overview/product-stories/design/iphone_16__c5bvots96suu_large.jpg"
     },
     {
       "id": 2,
       "title": "Samsung Galaxy S25 FE",
       "category": "Smartphone",
-      "description": "Smartphone Samsung dengan layar Dynamic AMOLED 2X 120 Hz dan kamera belakang tiga lensa.",
+      "description": "HP Samsung dengan layar AMOLED 120 Hz.",
       "price": 649,
       "thumbnail": "https://cdn2.cellphones.com.vn/x/media/catalog/product/s/a/samsung-galaxy-s25-fe-navy-1.jpg"
     },
@@ -20,7 +20,7 @@
       "id": 3,
       "title": "OnePlus 13R",
       "category": "Smartphone",
-      "description": "Smartphone OnePlus dengan Snapdragon 8 Gen 3, layar AMOLED 120 Hz, dan baterai 6.000 mAh.",
+      "description": "HP dengan Snapdragon 8 Gen 3 dan baterai 6.000 mAh.",
       "price": 599,
       "thumbnail": "https://image01-in.oneplus.net/media/202412/19/d4bf9ab6f3183d716f74b56f48e480ee.png"
     },
@@ -28,7 +28,7 @@
       "id": 4,
       "title": "Apple iPhone 17e",
       "category": "Smartphone",
-      "description": "Smartphone Apple dengan chip A19, layar Super Retina XDR 6,1 inci, dan kamera Fusion 48 MP.",
+      "description": "iPhone dengan chip A19 dan kamera 48 MP.",
       "price": 599,
       "thumbnail": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/iphone-17e.png"
     },
@@ -36,7 +36,7 @@
       "id": 5,
       "title": "Samsung Galaxy A56 5G",
       "category": "Smartphone",
-      "description": "Smartphone 5G dengan layar Super AMOLED 120 Hz, kamera utama 50 MP dengan OIS, dan baterai 5.000 mAh.",
+      "description": "HP 5G dengan layar AMOLED 120 Hz.",
       "price": 399,
       "thumbnail": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp"
     },
@@ -44,15 +44,15 @@
       "id": 6,
       "title": "Apple MacBook Air M4 13-inch",
       "category": "Laptop",
-      "description": "Laptop tipis Apple dengan chip M4, layar Liquid Retina 13,6 inci, dan daya tahan baterai hingga 18 jam.",
+      "description": "Laptop tipis Apple dengan chip M4.",
       "price": 999,
-      "thumbnail": "https://fr.shopping.rakuten.com/pictures/019981f8-eff5-74f6-83c5-47073c55300f.jpg"
+      "thumbnail": "https://www.apple.com/v/macbook-air/m/images/overview/design/design_hero__f4w6v4b9f0ya_large.jpg"
     },
     {
       "id": 7,
       "title": "ASUS ROG Zephyrus G14",
       "category": "Laptop",
-      "description": "Laptop gaming ringkas dengan layar 14 inci dan desain ROG untuk gaming serta pekerjaan kreatif.",
+      "description": "Laptop gaming 14 inci untuk gaming dan kreativitas.",
       "price": 1599,
       "thumbnail": "https://www.firstshop.co.za/cdn/shop/files/90nr0i01-m00350-gaming-laptops-1182298470.jpg?v=1753865836&width=1000"
     },
@@ -60,7 +60,7 @@
       "id": 8,
       "title": "Apple iPad mini A17 Pro",
       "category": "Tablet",
-      "description": "Tablet ringkas Apple dengan chip A17 Pro dan layar Liquid Retina 8,3 inci.",
+      "description": "Tablet ringkas dengan chip A17 Pro.",
       "price": 499,
       "thumbnail": "https://www.apple.com/newsroom/images/2024/10/apple-introduces-powerful-new-ipad-mini-built-for-apple-intelligence/article/Apple-iPad-mini-purple-241015_inline.jpg.large_2x.jpg"
     },
@@ -68,7 +68,7 @@
       "id": 9,
       "title": "Apple Watch Series 11 46mm",
       "category": "Smartwatch",
-      "description": "Jam tangan pintar Apple dengan casing aluminium Jet Black dan sport band hitam.",
+      "description": "Jam pintar Apple dengan desain aluminium.",
       "price": 399,
       "thumbnail": "https://www.switch.sg/cdn/shop/files/IMG-18079955_m_jpeg_1_2c5492f3-d18f-4be6-bc56-e3e936776eff.jpg?v=1757490035"
     },
@@ -76,7 +76,7 @@
       "id": 10,
       "title": "Sony WH-1000XM5",
       "category": "Headphones",
-      "description": "Headphone over-ear nirkabel Sony dengan active noise cancelling dan desain bantalan telinga empuk.",
+      "description": "Headphone nirkabel dengan noise cancelling.",
       "price": 349,
       "thumbnail": "https://cdn.uniquephoto.com/resources/uniquephoto/images/products/processed/SYCD3506.detail.a.png"
     }
